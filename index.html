@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Galería</title>
+  <link rel = "stylesheet" href = "style.css">
+</head>
+<body>
+  <header>
+    <h1>Administrar Galería</h1>
+    <div class="filtros">
+      <select id="filtro-tema">
+        <option value="todos">Todos los temas</option>
+      </select>
+      <select id="filtro-fecha">
+        <option value="todos">Todas las fechas</option>
+      </select>
+    </div>
+  </header>
+
+  <section class="subida">
+    <h2>Subir nueva imagen</h2>
+    <form id="form-subida">
+      <input type="file" id="imagen-input" accept="image/*" required />
+      <input type="text" id="tema-input" placeholder="Tema" required />
+      <input type="date" id="fecha-input" required />
+      <input type="text" id="nombre-input" placeholder="Nombre de la imagen" required />
+      <button type="submit">Subir</button>
+    </form>
+  </section>
+
+  <main id="galeria"></main>
+
+  <script src = "main.js"></script>
+  <footer>&copy; Codigo creado por Mi Persona (Maxi :b)</footer>
+</body>
+</html>
